@@ -16,10 +16,11 @@ one exception is the **Back catalogue** badge, for bringing them in.
 | **Elevatex** | Your Elevatex data export, as it is | Ask Elevatex for an export of your data. You get a zip like `elvtx-export-….zip`. |
 | **Fly UK** | The backup zip Fly UK gives you, and your Fly UK pilot ID | Ask Fly UK for your backup (like `flyukbackup_UKV1234.zip`). |
 | **VATSIM** | Just your VATSIM CID | No file: UniFly fetches your flight plans and connections from VATSIM's public records. |
+| **FsHub** | A personal token from FsHub | No file: on fshub.io go to **Settings › Integrations**, make a personal token and paste it in. UniFly fetches your flights with it once and doesn't keep it (you can delete it on FsHub afterwards). |
 
 ## How it works
 
-1. **Choose where your flights are**, then the file (or put in your VATSIM CID).
+1. **Choose where your flights are**, then the file (or put in your VATSIM CID or FsHub token).
 2. **Check the preview.** Nothing's added yet. It shows how many flights will come in and about how many hours, and
    what's being left out and why:
    - flights already in your UniFly logbook, or imported before
@@ -31,9 +32,9 @@ one exception is the **Back catalogue** badge, for bringing them in.
    It also tags circuits, flights flown with sim rate, and times it had to estimate (when a sim's clock wrapped round or
    jumped). If the file has airports UniFly doesn't know (old, renamed or made-up codes), they show as *Unknown airport*
    until the UniFly Team matches them. Your flights are fixed when they do.
-3. **Add your proof and import.** Except for FSAirlines (checked against your public FSAirlines signature), you add a
-   screenshot of your profile on that platform showing your name and your flights or hours. Only the UniFly Team sees
-   it.
+3. **Add your proof and import.** Except for FSAirlines (checked against your public FSAirlines signature) and FsHub
+   (your token shows the flights are yours), you add a screenshot of your profile on that platform showing your name and
+   your flights or hours. Only the UniFly Team sees it.
 4. **The UniFly Team checks it.** Until then your imported flights are only visible to you. Once it's approved they
    show in your logbook, and you get the **Back catalogue** badge. If it isn't approved, your account says why.
 
@@ -63,7 +64,7 @@ Your files aren't kept.
 - **FSAirlines and Fly UK:** read on the server straight away. Only the flights are kept, never the file.
 - **Volanta and Elevatex:** read in your browser. Only your flights (and, for Elevatex, a simplified path for each) are
   sent. Everything else in the export, like your email, friends and screenshots, stays on your computer.
-- **VATSIM:** no file at all.
+- **VATSIM and FsHub:** no file at all. Your FsHub token is only used to fetch your flights, then thrown away.
 
 What's kept is the imported flights, a short summary of the file for the UniFly Team to check against your proof, and
 your proof screenshot (deleted when the import is undone or removed).

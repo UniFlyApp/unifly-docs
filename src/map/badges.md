@@ -159,7 +159,7 @@ Jump to: [Flying](#flying) · [Places](#places) · [Destination of the week](#de
 
 ## Imported flights
 
-- 📦 **Back catalogue** *(1 pt)*: Bring your flights in from another platform (FSAirlines, Volanta, Elevatex, Fly UK or VATSIM), approved by the UniFly Team.
+- 📦 **Back catalogue** *(1 pt)*: Bring your flights in from another platform (FSAirlines, Volanta, Elevatex, Fly UK, VATSIM or FsHub), approved by the UniFly Team.
 - 🚀 **High flyer** *(1 pt)*: Reach FL410 or higher.
 - 🐇 **Short hop** *(1 pt)*: Complete a flight of under 30 minutes.
 - 🌍 **Long haul** *(1 pt)*: Complete a flight of 8 hours or more.
