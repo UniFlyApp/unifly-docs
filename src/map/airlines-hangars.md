@@ -97,6 +97,9 @@ What owners and staff can do:
 - **Fleet:** lease or buy aircraft from the **🏪 Aircraft market**: new ones (built to order), used ones from UniFly
   Leasing's stock, or ones other airlines are selling. Newer-generation types cost more but burn less; classics are
   cheaper but thirstier. Flying fewer aircraft families keeps costs down.
+- **Handing an aircraft back:** a leased aircraft handed back (or one sold to the market) is re-registered 2- and four
+  letters (like 2-ABYA) while it's between airlines, as lessors do. Its old registration is kept for your airline for
+  30 days, so you can put it on another aircraft. Whoever takes it from the market gives it a registration of their own.
 - **Maintenance:** each aircraft is a real airframe with A, C and D checks, done at the airline's bases. Very hard
   landings mean an inspection. Airframes have a working life, which can be extended once.
 - **Bases, routes and fares:** open bases, plan routes (the route planner estimates the profit for each aircraft type),
