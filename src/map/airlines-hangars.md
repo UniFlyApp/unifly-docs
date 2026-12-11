@@ -149,7 +149,11 @@ relaunch it, with the same code and members.
 - **Pilots:** a table of each pilot's role, rank, flights, hours, last flight and when they joined. Tap a column to sort
   it.
 - **Money:** this month in and out, and **who earns what**: each aircraft's and pilot's flights, hours and earnings, all
-  time or the last 30 days.
+  time or the last 30 days. The month so far counts this month's fixed bill (leases, insurance, staff and bases), which
+  is taken on the 1st, so early in a month it usually shows a loss that flying makes back.
+- **📊 Profit** (owners and anyone who can see the money): each aircraft's last 30 days: its flights, hours, what its
+  flights made after their own costs, its lease and insurance, and its profit per flying hour. Aircraft that haven't
+  flown for a week are flagged idle, with what they cost while parked.
 - **Flights, Marketing and Settings**, depending on your role.
 
 An airline's **value** is its cash and the aircraft it owns, less what it owes, plus six months of its recent profit.

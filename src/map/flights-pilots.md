@@ -83,6 +83,11 @@ The logbook keeps:
   centreline).
 - **Landing replay:** the last 1,000 ft of the approach as a chart.
 - **Wind:** the runway, the wind and the crosswind at the time.
+- **Stable approach:** when the map saw the whole final, whether the approach was stable (a steady descent and a
+  steady speed from 1,000 ft, and lined up with the runway from 500 ft) and, if not, why. Pilot stats show your
+  **Stable approaches %**.
+- **Weather:** where you took off and where you landed: the flight category (VFR, MVFR, IFR, LIFR), the temperature,
+  any weather (light rain, mist...) and the wind.
 - **Notes** for bounces, overruns, going off the side, hard landings and the like.
 - **🖼️ Landing card:** a picture of the landing to save or post in Discord.
 
@@ -96,7 +101,8 @@ card** picture of their stats to copy into Discord.
   underneath if they show them), *Flying days* (a square for every day of the last year, with their streak and their
   best), *Nearly there* (badges close to being earned) and recent flights. On your own page, **Where should I fly?**
   suggests up to five airports in reach of your aircraft and the time you've got, from where you last landed (places
-  you've never been first), each with Fly this and On the map.
+  you've never been first), each with Fly this and On the map. A pilot with [imported](imports.md) flights on show has
+  a **UniFly / + imported** switch above their numbers, to count them in or not.
 - **Landings:** the last 60 landing rates as a chart, and the best and average landing per aircraft type.
 - **Badges:** see [Badges](#badges) below.
 - **Logbook:** every flight they've ever flown on UniFly, one line each. Tap one for its details, landing, timeline,
@@ -104,6 +110,9 @@ card** picture of their stats to copy into Discord.
   landing card, or 🚩 Report. Search covers every flight. 🗺 **Plot routes** draws every route they've flown in the
   last 30 days, 90 days, year or all time. 🖼️ **Flight card** shows a flight as a picture to copy into Discord. Logbooks
   can be downloaded as CSV or opened as a **PDF** to print or save. Imported flights have their own list.
+  📝 adds a short **note** to one of your own flights: only you see it, unless you tick to show it on your public
+  logbook. 👏 gives another pilot's flight **kudos** (one each, tap again to take it back; you need to be signed in with
+  your pilot linked). Flights show how many kudos they've had, but not who from.
 - **Goals:** your own goals for the month, this month's challenges and tours, GA jobs near you, country challenges and
   passport stamps.
 - **Places:** the airports they've visited on a map (and how many more are in their imported flights), and their trends (hours each week for the last 26 weeks, and
@@ -170,13 +179,20 @@ distance.
 The 🏆 button (or **B**) opens the leaderboards. The front page has the pilot of the month and the top three of every
 board, for today, this week, this month or all time. *See all ›* opens a whole board.
 
-- **Smoothest landings** (today, the last 7 days or the latest), and landing boards for one airport or one aircraft
+- **Smoothest landings** (today, the last 7 days or the latest, each with a 👏 to give it kudos), and landing boards for one airport or one aircraft
   type. Landings stay on the board for 7 days and in the logbook for good.
 - **Most flights, most hours and most distance.**
 - **Hub league:** UniFly's [hubs](basics.md#hubs) ranked by hours flown this week, this month or last month.
 - **Badge points:** 1 a badge, more for bronze, silver, gold, special flights and hidden badges. Mishaps don't count.
-- **Pilot of the day, week and month:** most hours flown. The pilot of the month gets a gold badge.
-- **The week so far:** a recap of the week on UniFly.
+- **Pilot of the day and week:** most hours flown.
+- **Pilot of the month:** most points in the calendar month (UTC): 8 for each landed flight, 4 an hour (up to 4 hours a
+  flight), 12 for each day flown, 4 for each airport landed at and 4 for each stable approach. Flights under 20 minutes
+  don't count, and only 6 flights a day score. The board shows this month's race with each pilot's breakdown, and the
+  winner gets a gold badge. (Before December 2026 it was the most hours.) **Copy the race for Discord** posts the top five so
+  far, with the days left.
+- **The week so far:** a recap of the week on UniFly, with a **Type of the week** card for the most-flown aircraft
+  type.
+
 
 [UniFly in numbers](https://unifly.gg/numbers.php), linked from the leaderboards, shows how much flying happens on
 UniFly: flights, pilots and hours day by day, the busiest airports, the most flown aircraft and which sims pilots use.

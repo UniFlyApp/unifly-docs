@@ -77,6 +77,9 @@ models are from FlightGear and are credited on the map's credits page.
 the map gets slow (Preferences says so, with a button to turn them straight back on). You can set them to always On
 or Off.
 
+Zoom back out past the 3D aircraft and the map tilts back flat and turns north up by itself (not in the 3D view of a
+flight or photo mode).
+
 ### The 3D view of a flight
 
 Select a flight and press 🏔️ (or **3**) to fly round it in 3D, tilted over the hills and mountains, with its path at
@@ -136,8 +139,10 @@ The 🗺️ button holds the layers you can lay over the map:
 - **🔥 Traffic heatmap:** where UniFly pilots have flown over the last 7 or 30 days. The brighter, the more time flown.
 - **🛫 Popular routes:** the most-flown routes on UniFly. Tap one for its route page.
 - **🌊 Ocean tracks:** today's North Atlantic Tracks, east in blue and west in orange, each with its letter. Tap one for
-  its waypoints and flight levels. Between one set and the next, the old ones stay on, faded and marked expired. Track
-  data from natTrak (VATSIM).
+  its waypoints and flight levels. They're published one way at a time (westbound for the daytime, eastbound
+  overnight), and the map says which way the current set runs and until when: flights the other way fly their own
+  routes meanwhile. Between one set and the next, the old ones stay on, faded and marked expired. Track data from
+  natTrak (VATSIM).
 - **🕰️ Time machine:** see [below](#the-time-machine).
 
 **Day/night shading** is in Preferences → Map.
@@ -221,6 +226,9 @@ than flies and nothing slides or blinks.
 ## Sharing and embedding
 
 - The map's address keeps your view (position, zoom, filters and hub), so a copied link opens the same view.
+- It keeps what you had open too, so a reload goes back to it: a pilot's window (on the same tab), an airport, an
+  airline, the airlines window, events, badges, the leaderboards (on the same board), a hub's page, your account or
+  Preferences.
 - Pilots, flights, airports, aircraft types, routes and events all have their own links, which show a picture preview
   in Discord.
 - **Embedding:** add `?embed=1` to the map's address for a clean map with no buttons or panels, for a website, Discord

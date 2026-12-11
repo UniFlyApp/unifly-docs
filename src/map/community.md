@@ -43,10 +43,20 @@ The map spots group flights for you. Three or more pilots taking off from the sa
 
 ## Tours
 
-There are 32 ready-made tours, such as the Alps, Norway's fjords, Route 66, the North Atlantic ferry route, the
-Caribbean, Japan and the Himalayas. Find them with 🧭 Tours in the Events window, or *Browse the tours* on a pilot's
-Goals tab. Join from your own pilot page and fly the legs in order, at your own pace. There are badges for finishing 1,
-5 and 15 tours.
+There are over 60 ready-made tours, from 4 legs to a 46-leg Round the World in a Light Aircraft: the Alps, Norway's
+fjords, Route 66, the North Atlantic ferry route, Cape to Cairo, Round Australia, the Spine of the Andes, the Arctic
+Circle and many more. Find them with 🧭 Tours in the Events window, or *Browse the tours* on a pilot's Goals tab, and
+filter them by length (Short, Long, Epic). Join from your own pilot page and fly the legs in order, at your own pace.
+There are badges for finishing 1, 5 and 15 tours, a tour of 20 legs or more, and a tour with aircraft rules.
+
+**Aircraft tours** can only be flown in particular aircraft, and their legs only count in those types: Alaska Bush
+Pilot and PNG Bush in bush planes, the Scottish isles in an Islander or Twin Otter, Queen of the Skies in a 747,
+Superjumbo Routes in an A380, a Dakota Heritage run, Battle of Britain warbirds and Tiger Moth Country.
+
+**Suggest your own:** on your own pilot page, Tours → ✍️ *Suggest a tour*: give it a name, an emoji, what it's about,
+4 to 51 airports in order and, if you like, the aircraft its legs must be flown in. The UniFly Team looks at it, and
+once it's approved it's on the tours for everyone, with your name on it. You can see whether yours is waiting,
+approved or declined (and why), and take it back while it's waiting. You can have 3 waiting at once.
 
 **Seasonal tours** are only around in their season and come back each year: Christmas Markets and Northern Lights in
 winter, Santa's Delivery Round on Christmas Eve and Day, Haunted Halloween, Cherry Blossom in spring and Greek Island

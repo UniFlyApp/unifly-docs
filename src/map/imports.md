@@ -44,7 +44,10 @@ one exception is the **Back catalogue** badge, for bringing them in.
   and for VATSIM, which only knows when you logged on and off) and, where the platform kept them, its landing rate and
   g. Elevatex flights come with a simplified path: tap 🗺️ **Path** to see it on the map.
 - **Your pilot page** shows imported flights and hours under your UniFly ones (📦 +1,234 imported), and their airports
-  in the Places tab.
+  in the Places tab. A switch above the numbers, **UniFly / + imported**, counts them together: flights, hours,
+  landings, favourite aircraft and airports, favourite route, longest flight and more, with the UniFly figure
+  underneath. The Places map adds the airports only in imported flights, in gold. Landing figures, rank and badges are
+  always UniFly's.
 - **Plot routes** on your logbook can include your imported flights.
 
 ## Managing your imports
