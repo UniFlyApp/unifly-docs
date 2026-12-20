@@ -2,7 +2,7 @@
 
 # Badges
 
-There are 205 badges to earn on the live map, plus 14 mishaps just for fun and 6 hidden badges that stay a secret until someone earns them. Tap any badge on the map to see your progress, how rare it is and who earned it first, or open the badges window from the 👤 menu.
+There are 226 badges to earn on the live map, plus 14 mishaps just for fun and 6 hidden badges that stay a secret until someone earns them. Tap any badge on the map to see your progress, how rare it is and who earned it first, or open the badges window from the 👤 menu.
 
 Badges are worked out from your flights automatically. A few rules apply to all of them:
 
@@ -11,7 +11,7 @@ Badges are worked out from your flights automatically. A few rules apply to all 
 - **Badge points** (the Badges leaderboard): 1 for a badge, 2 bronze, 4 silver, 8 gold, 5 for a special flight and 3 for a hidden badge. Mishaps are worth nothing.
 - Special-flight landings at the difficult airports count at -175 fpm or gentler.
 
-Jump to: [Flying](#flying) · [Places](#places) · [Destination of the week](#destination-of-the-week) · [Circuits](#circuits) · [Aircraft and flights](#aircraft-and-flights) · [Gliders](#gliders) · [Big aircraft, small airports](#big-aircraft-small-airports) · [Imported flights](#imported-flights) · [Formation flying](#formation-flying) · [Events](#events) · [Leaderboards](#leaderboards) · [Landings](#landings) · [Special flights: famous routes](#special-flights-famous-routes) · [Special flights: difficult airports](#special-flights-difficult-airports) · [Around the globe](#around-the-globe) · [Ocean tracks](#ocean-tracks) · [Time of day and the calendar](#time-of-day-and-the-calendar) · [Loyalty](#loyalty) · [Virtual airlines](#virtual-airlines) · [GA jobs](#ga-jobs) · [Badge collecting](#badge-collecting) · [Approaches and the weather](#approaches-and-the-weather) · [Kudos and notes](#kudos-and-notes) · [Mishaps](#mishaps-)
+Jump to: [Flying](#flying) · [Places](#places) · [Destination of the week](#destination-of-the-week) · [Circuits](#circuits) · [Aircraft and flights](#aircraft-and-flights) · [Gliders](#gliders) · [Big aircraft, small airports](#big-aircraft-small-airports) · [Imported flights](#imported-flights) · [Formation flying](#formation-flying) · [Events](#events) · [Leaderboards](#leaderboards) · [Time of day and the calendar](#time-of-day-and-the-calendar) · [Landings](#landings) · [Special flights: famous routes](#special-flights-famous-routes) · [Special flights: difficult airports](#special-flights-difficult-airports) · [Around the globe](#around-the-globe) · [Ocean tracks](#ocean-tracks) · [Loyalty](#loyalty) · [Virtual airlines](#virtual-airlines) · [GA jobs](#ga-jobs) · [Badge collecting](#badge-collecting) · [Approaches and the weather](#approaches-and-the-weather) · [Kudos and notes](#kudos-and-notes) · [Mishaps](#mishaps-)
 
 ## Flying
 
@@ -21,6 +21,7 @@ Jump to: [Flying](#flying) · [Places](#places) · [Destination of the week](#de
 - 🏆 **Road warrior** *(gold, 8 pts)*: Fly 500 flights.
 - 🎖️ **Thousand club** *(gold, 8 pts)*: Fly 1,000 flights.
 - 💎 **Lifer** *(gold, 8 pts)*: Fly 2,500 flights.
+- 🏆 **Career pilot** *(gold, 8 pts)*: Fly 5,000 flights.
 - ⏱️ **10 hours** *(1 pt)*: Fly 10 hours.
 - 🕰️ **50 hours** *(bronze, 2 pts)*: Fly 50 hours.
 - 🏅 **100 hours** *(1 pt)*: Fly 100 hours.
@@ -28,9 +29,11 @@ Jump to: [Flying](#flying) · [Places](#places) · [Destination of the week](#de
 - 👑 **1,000 hours** *(gold, 8 pts)*: Fly 1,000 hours.
 - 🪙 **2,500 hours** *(gold, 8 pts)*: Fly 2,500 hours.
 - 🌟 **5,000 hours** *(gold, 8 pts)*: Fly 5,000 hours.
+- 🎖️ **Ten thousand hours** *(gold, 8 pts)*: Fly 10,000 hours.
 - 📏 **10,000 miles** *(bronze, 2 pts)*: Fly 10,000 nm in total.
 - 🔄 **Around the world** *(silver, 4 pts)*: Fly 21,600 nm in total (once round the Earth).
 - 🛰️ **100,000 miles** *(gold, 8 pts)*: Fly 100,000 nm in total.
+- 🌙 **To the Moon** *(gold, 8 pts)*: Fly 207,560 nm in total: the distance from the Earth to the Moon.
 - 📅 **Regular** *(bronze, 2 pts)*: Fly on 7 days in a row.
 
   A day counts when you fly on it (UTC). Miss a day and the count starts again.
@@ -41,7 +44,7 @@ Jump to: [Flying](#flying) · [Places](#places) · [Destination of the week](#de
 
 ## Places
 
-- 🐦 **Early bird** *(bronze, 2 pts)*: Be the first to land at an airport on the day 10 times.
+- 🐦 **First light** *(bronze, 2 pts)*: Be the first to land at an airport on the day 10 times.
 
   Land at an airport before anyone else on UniFly that day (UTC). Any airport counts, and each day starts again: early mornings and quiet airports are your friends.
 - 🥇 **First in** *(silver, 4 pts)*: Be the first to land at an airport on the day 50 times.
@@ -84,6 +87,17 @@ Jump to: [Flying](#flying) · [Places](#places) · [Destination of the week](#de
   The airport's elevation must be over 8,000 ft, such as La Paz, Cusco or Lhasa.
 - 🌌 **Mountain by night** *(silver, 4 pts)*: Land in the dark at an airport over 8,000 ft.
 - 🛥️ **Splashdown** *(1 pt)*: Land at a seaplane base.
+- 🛶 **Seaplane hopper** *(silver, 4 pts)*: Land at 10 different seaplane bases.
+
+  Seaplane bases (and water aerodromes) listed by OurAirports. Each one counts once.
+- 🚩 **Pioneer** *(1 pt)*: Be the first UniFly pilot ever to land at an airport.
+
+  The first landing at that airport by anyone on UniFly, ever (since the map started keeping logbooks). Imported flights and teleports don't count.
+- 🧭 **Pathfinder** *(silver, 4 pts)*: Be the first UniFly pilot ever to land at 10 airports.
+- 🏔️ **Frontier pilot** *(gold, 8 pts)*: Be the first UniFly pilot ever to land at 50 airports.
+- 🏛️ **Capital collector** *(silver, 4 pts)*: Land within 40 nm of 25 different capital cities.
+
+  A landing at an airport within 40 nm of a country's capital city (the seat of government). Each capital counts once.
 - 🏙️ **Big airports** *(silver, 4 pts)*: Visit 50 different large international airports.
 - 🌾 **Grass roots** *(silver, 4 pts)*: Visit 100 different small airfields.
 - 🌪️ **Whirlwind** *(gold, 8 pts)*: Visit airports on 6 continents within 7 days.
@@ -112,6 +126,12 @@ Jump to: [Flying](#flying) · [Places](#places) · [Destination of the week](#de
 - 🗺️ **Epic voyager** *(gold, 8 pts)*: Finish a tour of 20 legs or more.
 - ✍️ **Tour designer** *(1 pt)*: Suggest a tour the UniFly Team approves.
 - 🥾 **Trailblazer** *(silver, 4 pts)*: Have 5 other pilots finish a tour you suggested.
+- 🌟 **Tour of the month** *(silver, 4 pts)*: Finish the tour of the month within its month.
+
+  Each month one of the tours is picked as the tour of the month (it's at the top of the Tours tab). Fly all of its legs and finish it before the month ends.
+- 🗺️ **On the trail** *(silver, 4 pts)*: Get the destination of the week's passport stamp 4 weeks in a row.
+
+  Land at the destination of the week in 4 weeks running for their passport stamps. Miss a week and it starts again.
 
 ## Circuits
 
@@ -151,6 +171,15 @@ Jump to: [Flying](#flying) · [Places](#places) · [Destination of the week](#de
   A widebody airliner such as a 747, 777, 787, A330, A350 or A380.
 - 🚁 **Rotorhead** *(1 pt)*: Fly a helicopter.
 - 🌀 **Whirlybird** *(1 pt)*: Fly a gyroplane (autogyro).
+- 📮 **Postage stamp** *(1 pt)*: Land at an airport whose longest runway is under 1,500 ft.
+
+  From the airport's runways (OurAirports): the longest one under 1,500 ft. A STOL aircraft or a helicopter helps.
+- 🌌 **Edge of space** *(gold, 8 pts)*: Fly above FL600, or faster than Mach 2.
+
+  Your highest flight level over 60,000 ft (Concorde cruised at about FL600), or Mach 2 or more: newer UniFly clients send the Mach number.
+- 🧳 **Long-haul regular** *(silver, 4 pts)*: Complete 25 flights of 8 hours or more.
+
+  Flights of 8 hours or more from take-off to landing, flown at normal speed (not mostly sped up).
 - ✈️ **Four engines** *(1 pt)*: Fly a four-engined aircraft.
 - 📼 **Classic** *(bronze, 2 pts)*: Fly 10 hours in older types (a 727, MD-80, 747-400, A340…).
 - 🔋 **Next gen** *(bronze, 2 pts)*: Fly 10 hours in new-generation types (a neo, MAX, 787, A350, A220…).
@@ -181,6 +210,8 @@ Jump to: [Flying](#flying) · [Places](#places) · [Destination of the week](#de
 
   Dark means the sun is more than 6° below the horizon where you took off or landed.
 - 🦉 **Night flyer** *(1 pt)*: Fly 10 flights in the dark.
+- 🌃 **Night shift** *(silver, 4 pts)*: Fly 50 flights in the dark.
+- 🦇 **Creature of the night** *(gold, 8 pts)*: Fly 200 flights in the dark.
 - 🌃 **All-nighter** *(1 pt)*: Take off and land in the dark, on the same flight.
 - 🌅 **Early bird** *(1 pt)*: Take off between 04:00 and 06:00 local time.
 
@@ -200,6 +231,9 @@ Jump to: [Flying](#flying) · [Places](#places) · [Destination of the week](#de
 - 🦆 **Big formation** *(silver, 4 pts)*: Fly in a formation of 4 or more pilots for 10 minutes.
 
   Four or more of you together, each close to the next (within half a mile and 300 ft), for 10 minutes in a row.
+- 🎉 **Party flyer** *(silver, 4 pts)*: Fly 10 flights with your flight party.
+
+  A flight counts when someone else in your flight party is flying at the same time as you, at some point during it.
 
 ## Events
 
@@ -217,12 +251,47 @@ Jump to: [Flying](#flying) · [Places](#places) · [Destination of the week](#de
 
   Weeks run Monday to Sunday (UTC). Awarded when the week ends.
 - 🥇 **Pilot of the week** *(1 pt)*: Finish a week 1st for hours flown.
+- 🎯 **Challenge champion** *(gold, 8 pts)*: Make the smoothest landing at the week's landing challenge airport.
+
+  Each week (Monday to Sunday, UTC) one tricky airport is the landing challenge, on the leaderboards and in Events & tours. The smoothest landing there that week wins when the week ends.
 - 🏆 **Pilot of the month** *(gold, 8 pts)*: Finish a calendar month top of the Pilot of the month points.
 
   Months are calendar months (UTC). Crowned on the 1st for the month just gone, and shown on the leaderboards.
 - 🏁 **Record holder** *(silver, 4 pts)*: Hold the fastest time on a route in your aircraft type (one flown there at least 3 times).
 
   Each route has a record for each aircraft type (so a 737 only races 737s, and Concorde other Concordes): the fastest whole flight, with no teleports or holding. See it on the route's page.
+
+## Time of day and the calendar
+
+- 🥚 **Egg hunter** *(1 pt)*: Find an Easter egg: land at one of the airports where they're hidden over Easter.
+
+  Over Easter (Good Friday to Easter Monday, UTC) eggs are hidden at 10 airports, a different 10 each year, shown on the map. Land at one to find it.
+- 🧺 **Egg basket** *(silver, 4 pts)*: Find 5 Easter eggs in one Easter.
+
+  Find 5 of the 10 Easter eggs in the same Easter: they're on the map from Good Friday to Easter Monday (UTC).
+- 🌇 **Sunset landing** *(1 pt)*: Touch down within 10 minutes of sunset.
+
+  Sunset where you land (the sun dipping below the horizon), worked out from the sun: 10 minutes either side.
+- 🌅 **Sunrise take-off** *(1 pt)*: Take off within 10 minutes of sunrise.
+
+  Sunrise where you take off (the sun coming over the horizon), worked out from the sun: 10 minutes either side.
+- 😴 **Red-eye** *(1 pt)*: Take off between 22:00 and 02:00 local time where you leave, and land between 05:00 and 08:00 local time where you arrive.
+
+  An overnight flight of an hour or more. Both times are local: the take-off's where you leave, the landing's where you arrive (worked out from the sun, so they can be a few minutes off the clocks).
+- 🛋️ **Weekend warrior** *(silver, 4 pts)*: Fly on both days of 4 weekends in a row.
+
+  Saturday and Sunday (UTC), both flown, four weekends running. Miss a day and the count starts again.
+- 🎄 **Christmas flight** *(1 pt)*: Fly on Christmas Day.
+
+  Take off or land on 25 December (UTC). Only on the day: if you miss it, there's next year.
+- 🎆 **New Year in the air** *(silver, 4 pts)*: Be in the air at midnight (UTC) on New Year's Eve.
+
+  Airborne as the clock strikes midnight UTC going into 1 January. Only on the night: if you miss it, there's next year.
+- 🎃 **Spooky flight** *(1 pt)*: Fly on Halloween (31 October).
+
+  Take off or land on 31 October (UTC). Only on the day: if you miss it, there's next year.
+- 🐸 **Leap day** *(1 pt)*: Fly on 29 February.
+- 🎂 **Anniversary** *(1 pt)*: Fly on the anniversary of your first day on UniFly.
 
 ## Landings
 
@@ -370,32 +439,6 @@ Jump to: [Flying](#flying) · [Places](#places) · [Destination of the week](#de
 
   Eastbound tracks are lettered back from Z and come out each evening; each letter counts once, whichever day you fly it.
 
-## Time of day and the calendar
-
-- 🌇 **Sunset landing** *(1 pt)*: Touch down within 10 minutes of sunset.
-
-  Sunset where you land (the sun dipping below the horizon), worked out from the sun: 10 minutes either side.
-- 🌅 **Sunrise take-off** *(1 pt)*: Take off within 10 minutes of sunrise.
-
-  Sunrise where you take off (the sun coming over the horizon), worked out from the sun: 10 minutes either side.
-- 😴 **Red-eye** *(1 pt)*: Take off between 22:00 and 02:00 local time where you leave, and land between 05:00 and 08:00 local time where you arrive.
-
-  An overnight flight of an hour or more. Both times are local: the take-off's where you leave, the landing's where you arrive (worked out from the sun, so they can be a few minutes off the clocks).
-- 🛋️ **Weekend warrior** *(silver, 4 pts)*: Fly on both days of 4 weekends in a row.
-
-  Saturday and Sunday (UTC), both flown, four weekends running. Miss a day and the count starts again.
-- 🎄 **Christmas flight** *(1 pt)*: Fly on Christmas Day.
-
-  Take off or land on 25 December (UTC). Only on the day: if you miss it, there's next year.
-- 🎆 **New Year in the air** *(silver, 4 pts)*: Be in the air at midnight (UTC) on New Year's Eve.
-
-  Airborne as the clock strikes midnight UTC going into 1 January. Only on the night: if you miss it, there's next year.
-- 🎃 **Spooky flight** *(1 pt)*: Fly on Halloween (31 October).
-
-  Take off or land on 31 October (UTC). Only on the day: if you miss it, there's next year.
-- 🐸 **Leap day** *(1 pt)*: Fly on 29 February.
-- 🎂 **Anniversary** *(1 pt)*: Fly on the anniversary of your first day on UniFly.
-
 ## Loyalty
 
 - 🏡 **Local** *(silver, 4 pts)*: Land at the same airport 50 times.
@@ -445,6 +488,12 @@ Jump to: [Flying](#flying) · [Places](#places) · [Destination of the week](#de
 - 🥶 **Ice runway** *(1 pt)*: Land when it's -20 °C or colder at the airport.
 - 🔥 **Furnace** *(1 pt)*: Land when it's 40 °C or hotter at the airport.
 - 🎭 **Big stage** *(silver, 4 pts)*: Land at -60 fpm or gentler at a large international airport.
+- 🌧️ **All-weather pilot** *(silver, 4 pts)*: Land 10 times when the airport's weather is IFR or worse.
+
+  Each landing where the airport's weather report at the time said IFR or LIFR: low cloud or poor visibility.
+- 🎐 **Crosswind veteran** *(silver, 4 pts)*: Land 25 times with a crosswind of 15 kt or more.
+
+  Worked out from the airport's weather report when you landed and the runway you landed on, as for the Crosswind badge.
 
 ## Kudos and notes
 
