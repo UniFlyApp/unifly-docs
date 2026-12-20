@@ -3,3 +3,10 @@ title = "UniFly Documentation"
 authors = ["Serophots"]
 language = "en"
 src = "src"
+
+[output.html]
+
+# (20 Dec 2026) Pages that moved when the docs were numbered: the old addresses still work
+[output.html.redirect]
+"/map/basics.html" = "getting-around.html"
+"/map/linking.html" = "../account/linking.html"

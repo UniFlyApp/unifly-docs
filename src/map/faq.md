@@ -2,7 +2,7 @@
 
 ## I can't link my pilot
 
-See **[Linking your pilot](linking.md#when-it-doesnt-work)**: the code has to be the whole callsign, exactly (like
+See **[Linking your pilot](../account/linking.md#when-it-doesnt-work)**: the code has to be the whole callsign, exactly (like
 `UF4821`), you need to be connected and loaded into a flight (not the menus), and codes last 30 minutes.
 
 ## I'm not showing on the map
@@ -23,7 +23,7 @@ See **[Linking your pilot](linking.md#when-it-doesnt-work)**: the code has to be
   long-flight badges.
 - **Slewing and teleports:** no take-off or landing is logged from moving the aircraft in slew mode or teleporting.
 - **Opted out:** pilots who've opted out of recording don't get landings recorded. See
-  [Privacy and opting out](index.html#privacy-and-opting-out).
+  [Privacy and opting out](../account/privacy.md#privacy-and-opting-out).
 
 If a rate looks wrong, use **🚩 Report** on the flight (live or in your logbook) and the UniFly Team will take a look.
 

@@ -11,7 +11,7 @@ Once you're linked:
 - **Your pilot page is yours:** a banner, your Discord picture, home airport, favourite aircraft and links.
 - **Me mode sets itself up** on every device you sign in on: 🧑‍✈️ Find me, your arrival in the corner, your rank.
 - **Your logbook is yours to look after:** notes on flights, pictures on flights, taking off unfinished flights,
-  [importing flights](imports.md) from other platforms.
+  [importing flights](../map/imports.md) from other platforms.
 - **Tours, challenges and goals** show your progress, and you can join tours and suggest your own.
 - **Stream overlays** follow your pilot even if you change your nickname, and you can show as LIVE from Twitch.
 - **Flight parties, clubs, virtual airlines and your hangar**, which all need to know which pilot is you.
@@ -22,7 +22,7 @@ Once you're linked:
 You need:
 
 1. **The UniFly client**, installed and working: it shows **Network** and **Simulator** as green `Connected` when
-   you're flying. (See [Installation](../guide/installation/installation.md).)
+   you're flying. (See [Installing UniFly](../guide/installation/installation.md).)
 2. **To have flown on UniFly at least once** from this PC, so the map knows your pilot.
 3. **To be signed in to the map** with Discord: 👤 (bottom right) → **Sign in with Discord**.
 
@@ -50,20 +50,10 @@ The code proves the pilot is yours: only someone flying as that pilot can put th
 
 Your pilot now shows on the account page as *You fly as **(your name)*** with a **✓ verified** tag.
 
-## Flying from more than one PC, or after reinstalling
+## More than one PC
 
-The map knows your pilot by the UniFly client on your PC. A **new PC, or a fresh install of the client**, looks to the
-map like a brand new pilot, even with the same nickname, so its flights won't land in your logbook.
-
-To fix that, add the new PC to your pilot:
-
-1. Sign in on the map and open 👤 → **Your account** → **Account** tab → **Your pilot**.
-2. Press **Add another PC**. You get a code, as above.
-3. **From the new PC**, put the code in the callsign box in the UniFly client and connect.
-4. The map says **✓ This PC is added to your pilot**. Flights from that PC count as yours from then on, and the
-   flights it had already flown move into your logbook too.
-
-Do this once for each PC you fly from.
+Fly from another PC too, or reinstalled the UniFly client? Each PC needs adding to your pilot once: see
+**[Flying from another PC](another-pc.md)**.
 
 ## When it doesn't work
 
@@ -74,7 +64,7 @@ Do this once for each PC you fly from.
 - Check you're **connected**: Network and Simulator both green `Connected` in the client.
 - Check you're **in a flight**, not the sim's menus or a loading screen. The map doesn't see pilots in the menus.
 - Look for yourself on the map: if your aircraft shows with the code as its callsign, give it a few more seconds.
-  If it doesn't show at all, see [I'm not showing on the map](faq.md#im-not-showing-on-the-map).
+  If it doesn't show at all, see [I'm not showing on the map](../map/faq.md#im-not-showing-on-the-map).
 
 **The code stopped working**
 
@@ -94,7 +84,7 @@ they'll unlink it, then link again from your own PC.
 **My flights from before aren't in my logbook**
 
 They were probably flown from another PC, or before you reinstalled the client. Use **Add another PC** from that PC
-(see above) and its flights join your logbook.
+(see [Flying from another PC](another-pc.md)) and its flights join your logbook.
 
 **I changed my nickname**
 

@@ -1,25 +1,39 @@
-<!-- # Summary -->
-# Welcome to UniFly
+# Summary
 
 [Introduction](./introduction.md)
 
-# User Guide
-- [Installation](guide/installation/installation.md)
-
-# Live Map
-- [Live Map](map/README.md)
-    - [Linking your pilot](map/linking.md)
-    - [Using the map](map/basics.md)
-    - [Flights, pilots & badges](map/flights-pilots.md)
-        - [Every badge](map/badges.md)
+- [Getting started](start/README.md)
+    - [Installing UniFly](guide/installation/installation.md)
+    - [Your account](account/README.md)
+        - [Signing in](account/signing-in.md)
+        - [Linking your pilot](account/linking.md)
+        - [Flying from another PC](account/another-pc.md)
+        - [Privacy and opting out](account/privacy.md)
+- [Using the map](map/README.md)
+    - [Getting around](map/getting-around.md)
+    - [Aircraft on the map](map/aircraft.md)
+    - [Airports](map/airports.md)
+    - [Map layers](map/layers.md)
+    - [Preferences, Me mode and notifications](map/preferences.md)
+    - [Keyboard shortcuts, sharing and embedding](map/shortcuts-sharing.md)
+- [Flights and pilots](map/flights-pilots.md)
+    - [The flight panel](map/flight-panel.md)
+    - [Your logbook](map/logbook.md)
         - [Importing your flights](map/imports.md)
-    - [Events, tours & community](map/community.md)
-    - [Streaming with UniFly](map/streaming.md)
-    - [Virtual airlines & hangars](map/airlines-hangars.md)
-    - [Troubleshooting & FAQ](map/faq.md)
-
-# Advanced Guides
-
-- [ATC Adapter](atc/README.md)
-    - [Setting up Sector Files](atc/sector-files.md)
+    - [Pilot pages and ranks](map/pilot-pages.md)
+    - [Badges](map/badges-about.md)
+        - [Every badge](map/badges.md)
+    - [Leaderboards and Pilot of the month](map/leaderboards.md)
+- [Events and community](map/community.md)
+    - [Events and flight parties](map/events.md)
+    - [Tours](map/tours.md)
+    - [Challenges](map/challenges.md)
+    - [Clubs](map/clubs.md)
+    - [Destination of the week](map/destination.md)
+    - [The UniFly Discord](map/discord.md)
+- [Streaming](map/streaming.md)
+- [Virtual airlines and hangars](map/airlines-hangars.md)
+- [Troubleshooting and FAQ](map/faq.md)
+- [ATC](atc/README.md)
+    - [Setting up sector files](atc/sector-files.md)
     - [Connecting ATC to UniFly](atc/unifly-adapter.md)
