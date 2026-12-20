@@ -1,5 +1,10 @@
 # Troubleshooting & FAQ
 
+## I can't link my pilot
+
+See **[Linking your pilot](linking.md#when-it-doesnt-work)**: the code has to be the whole callsign, exactly (like
+`UF4821`), you need to be connected and loaded into a flight (not the menus), and codes last 30 minutes.
+
 ## I'm not showing on the map
 
 - **Check you're connected:** the UniFly client should show both Network and Simulator as green `Connected`.

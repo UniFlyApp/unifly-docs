@@ -8,6 +8,7 @@
 
 # Live Map
 - [Live Map](map/README.md)
+    - [Linking your pilot](map/linking.md)
     - [Using the map](map/basics.md)
     - [Flights, pilots & badges](map/flights-pilots.md)
         - [Every badge](map/badges.md)

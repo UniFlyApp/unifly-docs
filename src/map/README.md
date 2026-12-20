@@ -32,6 +32,7 @@ Most of the map works without an account. Sign in with Discord from the 👤 but
 
 - **Link your pilot.** Fly once with the code your account gives you as your callsign. That proves the pilot is yours.
   If you fly from more than one PC, use **Add another PC** on your account so those flights count as yours too.
+  **[Linking your pilot](linking.md)** has every step, and what to do when it doesn't work.
 - **Follow pilots**, get alerts on every device you sign in on, and have Me mode set up automatically.
 - **Make your pilot page your own** with a banner, your Discord picture, home airport, favourite aircraft and links.
 - **Save stream overlays** with links that never change.
