@@ -25,5 +25,6 @@ UniFly: flights, pilots and hours day by day, the busiest airports, the most flo
 
 Pilots who have opted out of the records don't appear.
 
-The **Clubs** tab ranks [clubs](clubs.md) by their pilots' hours this month. Today's flight and the landing challenge of
+The **Clubs** board ranks [clubs](clubs.md) by their pilots' hours this month: tap one for its page. Starting and
+joining a club is in Events & tours → 👥 Clubs. Today's flight and the landing challenge of
 the week are in [Challenges](challenges.md) (the leaderboards have a line to each).

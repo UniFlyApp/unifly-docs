@@ -1,19 +1,26 @@
 # Clubs
 
-A club is a group of pilots who fly together under one name: a crew, friends, a squadron. Clubs are on the
-**Clubs** tab of the 🏆 leaderboards, ranked by their pilots' hours this month.
+A club is a group of pilots who fly together under one name and add up their hours each month: a crew, friends, a
+squadron. Clubs live in **📅 Events & tours → 👥 Clubs**: start or join one there, and every club's page opens from
+there. The 🏆 leaderboards' **Clubs** board ranks them by their pilots' hours this month, and tapping a club there opens
+its page.
+
+A club isn't a [virtual airline](airlines-hangars.md): there's no fleet, routes or money, just a group to fly with. You can
+be in a club and a virtual airline at the same time.
+
+Pilots in a club show its emoji and tag beside their rank on their [pilot page](pilot-pages.md): tap it for the club.
 
 ## Joining a club
 
 You need to be [signed in with your pilot linked](../account/linking.md). You can be in **one club at a time**.
 
-- **Open clubs:** open the club from the Clubs tab and press **Join**.
-- **Invite-only clubs** (🔒): ask whoever runs it for its **code**, type it in *Got a code?* on the Clubs tab and press
+- **Open clubs:** open the club from 👥 Clubs and press **Join**.
+- **Invite-only clubs** (🔒): ask whoever runs it for its **code**, type it in *Got a code?* on 👥 Clubs and press
   **Join**.
 
 ## Starting a club
 
-On the Clubs tab press **Start a club** and give it:
+In 📅 Events & tours → 👥 Clubs press **Start a club** and give it:
 
 - a **name** (3 to 40 characters) and a **tag** of 2 to 5 letters or numbers, like `OWL` or `VXL`: both its own,
 - an emoji and a line about it (both optional),
