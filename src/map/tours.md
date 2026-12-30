@@ -14,7 +14,12 @@ There are badges for finishing 1, 5 and 15 tours, a tour of 20 legs or more, and
 
 **Aircraft tours** can only be flown in particular aircraft, and their legs only count in those types: Alaska Bush
 Pilot and PNG Bush in bush planes, the Scottish isles in an Islander or Twin Otter, Queen of the Skies in a 747,
-Superjumbo Routes in an A380, a Dakota Heritage run, Battle of Britain warbirds and Tiger Moth Country.
+Superjumbo Routes in an A380, a Dakota Heritage run, Battle of Britain warbirds and Tiger Moth Country. Round the World
+in a Light Aircraft takes any light fixed-wing aircraft (ICAO wake category Light: up to 7,000 kg take-off weight).
+
+**Floatplane tours** land on water: Out Islands by Floatplane (the Bahamas, from Bimini's seaplane base) and Virgin
+Islands by Seaplane (every stop a seaplane base). A seaplane base is only a point in the harbour, so a water landing
+named after the runway next door (within 3 nm) still counts for it.
 
 **Suggest your own:** on your own pilot page, Tours → ✍️ *Suggest a tour*: give it a name, an emoji, what it's about,
 4 to 51 airports in order and, if you like, the aircraft its legs must be flown in, and a **note for each leg** (one line
