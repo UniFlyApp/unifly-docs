@@ -19,8 +19,8 @@ simplified path for older ones, so Show on map works for every flight. Logbooks 
 
 Each flight shows the [Pilot of the month](leaderboards.md) points it earned (*+26 pts*). Point at it (or tap it, or
 open the flight) to see where they came from: the landed flight, its hours, the first flight of the day, a new airport
-this month, a stable approach and, from January 2027, the bonuses. A flight that didn't score says why (too short, too
-many flights that day, or no landing at an airport).
+this month, a stable approach and, from January 2027, the bonuses. A flight that didn't score says why (too short, or no
+landing at an airport), and one past the day's limit says it earned only its flight time.
 
 ## 👥 Flown with
 

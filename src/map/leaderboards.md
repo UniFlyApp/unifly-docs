@@ -14,7 +14,9 @@ board, for today, this week, this month or all time. *See all ›* opens a whole
   are bonus points too: 20 for the destination of the week (once a week), 6 a tour leg, 30 for finishing a tour (50 for
   the tour of the month) and 15 for flying an event (once each). **How points work** on the board lists them all. Flights under 20 minutes
   don't count, and only 6 flights a day score. From January 2027 that's fairer to short hops and long-hauls alike:
-  flights from 15 minutes count, up to 10 a day, and each hour past a flight's 4th scores 1. Each flight in a
+  flights from 15 minutes count, and each hour past a flight's 4th scores 1. Up to 10 flights a day score in full;
+  after that, a flight still earns its hours (and a destination of the week or event bonus), just not the points for
+  the flight, a new airport or a stable approach. Each flight in a
   [logbook](logbook.md#-points-on-each-flight) shows the points it earned, and pilot pages show every point earned. The board shows this month's race with each pilot's breakdown, and the
   winner gets a gold badge. (Before December 2026 it was the most hours.) **Copy the race for Discord** posts the top five so
   far, with the days left.
