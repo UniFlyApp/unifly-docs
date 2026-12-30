@@ -1,10 +1,15 @@
 # Tours
 
-There are over 60 ready-made tours, from 4 legs to a 46-leg Round the World in a Light Aircraft: the Alps, Norway's
+There are over 70 ready-made tours, from 4 legs to the 144-leg A2B World Tour: the Alps, Norway's
 fjords, Route 66, the North Atlantic ferry route, Cape to Cairo, Round Australia, the Spine of the Andes, the Arctic
 Circle and many more. Find them with 🧭 Tours in the Events window, or *Browse the tours* on a pilot's Goals tab, and
 filter them by length (Short, Long, Epic), region, or kind: **🏞️ Sightseeing** (tours built round the views),
 **📜 History** (famous routes and the stories behind them), aircraft rules, seasonal, or by pilots. Join from your own pilot page and fly the legs in order, at your own pace.
+
+**🗺️ A2B World Tour (2023)** is UniFly's very first tour, from A2B FlightSim's 2023 World Tour: Lisbon round Europe,
+the Nordics and Russia, through the Middle East and right round Africa to Doha, a country at a time (144 legs, about
+51,000 nm). Liechtenstein's only airfield is the heliport at Balzers, so bring a helicopter for that leg, or land on
+its pad if you dare.
 There are badges for finishing 1, 5 and 15 tours, a tour of 20 legs or more, and a tour with aircraft rules.
 
 **Aircraft tours** can only be flown in particular aircraft, and their legs only count in those types: Alaska Bush

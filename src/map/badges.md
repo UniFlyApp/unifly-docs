@@ -2,7 +2,7 @@
 
 # Badges
 
-There are 226 badges to earn on the live map, plus 14 mishaps just for fun and 6 hidden badges that stay a secret until someone earns them. Tap any badge on the map to see your progress, how rare it is and who earned it first, or open the badges window from the 👤 menu.
+There are 227 badges to earn on the live map, plus 14 mishaps just for fun and 6 hidden badges that stay a secret until someone earns them. Tap any badge on the map to see your progress, how rare it is and who earned it first, or open the badges window from the 👤 menu.
 
 Badges are worked out from your flights automatically. A few rules apply to all of them:
 
@@ -41,6 +41,9 @@ Jump to: [Flying](#flying) · [Places](#places) · [Destination of the week](#de
 - 🔥 **Unstoppable** *(gold, 8 pts)*: Fly on 100 days in a row.
 - 📆 **Every day for a year** *(gold, 8 pts)*: Fly on 365 days in a row.
 - 🏃 **Marathon day** *(1 pt)*: Fly 12 hours in one day (UTC).
+- 🕰️ **Founding pilot** *(gold, 8 pts)*: Flew on UniFly in its first summer, June 2023.
+
+  For the pilots who flew on UniFly's first version in June 2023. Their flights from then are in their logbooks and count like any other.
 
 ## Places
 
@@ -201,7 +204,7 @@ Jump to: [Flying](#flying) · [Places](#places) · [Destination of the week](#de
 
 ## Imported flights
 
-- 📦 **Back catalogue** *(1 pt)*: Bring your flights in from another platform (FSAirlines, Volanta, Elevatex, Fly UK, VATSIM or FsHub), approved by the UniFly Team.
+- 📦 **Back catalogue** *(1 pt)*: Bring your flights in from another platform (FSAirlines, Volanta, Elevatex, SimToolKit Pro, Fly UK, VATSIM or FsHub), approved by the UniFly Team.
 - 🚀 **High flyer** *(1 pt)*: Reach FL410 or higher.
 - 🐇 **Short hop** *(1 pt)*: Complete a flight of under 30 minutes.
 - 🌍 **Long haul** *(1 pt)*: Complete a flight of 8 hours or more.

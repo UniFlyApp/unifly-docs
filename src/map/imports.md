@@ -12,8 +12,9 @@ one exception is the **Back catalogue** badge, for bringing them in.
 | From | What you need | How to get it |
 |---|---|---|
 | **FSAirlines** | Your CSV log, and your FSAirlines pilot ID | On fsairlines.net: **Pilot › Logbook › CSV Log Export**. The file is called something like `pilot_12345_log.csv`; the number in its name is your pilot ID. |
-| **Volanta** | Either export, as it is | Volanta's own export (ask Volanta for an export of your data: a zip with a file for each flight), or the zip from the free [Volanta data exporter](https://github.com/Scyks/volanta-data-exporter) app (someone else's app; it can take a few hours for a big logbook). Pick which one you've got. |
+| **Volanta** | Either export, as it is | Volanta's own export (ask Volanta for an export of your data: a zip with a file for each flight), or the zip from the free [Volanta data exporter](https://github.com/Scyks/volanta-data-exporter) app (someone else's app; it can take a few hours for a big logbook). UniFly works out which one you've got. |
 | **Elevatex** | Your Elevatex data export, as it is | Ask Elevatex for an export of your data. You get a zip like `elvtx-export-….zip`. |
+| **SimToolKit Pro** | Your logbook export, and a screenshot of your SimToolKit Pro logbook | In SimToolKit Pro: **Logbook › Export**. You get a file like `stkp-flight-log-export.csv`. Its export has no distances, so they're worked out from the airports. Older flights that only say who made the add-on (ZIBO, ToLiSS, FlyJSim…) get their aircraft type worked out from that and the flight, marked *Type guessed*. |
 | **Fly UK** | The backup zip Fly UK gives you, and your Fly UK pilot ID | Ask Fly UK for your backup (like `flyukbackup_UKV1234.zip`). |
 | **VATSIM** | Just your VATSIM CID | No file: UniFly fetches your flight plans and connections from VATSIM's public records. |
 | **FsHub** | A personal token from FsHub | No file: on fshub.io go to **Settings › Integrations**, make a personal token and paste it in. UniFly fetches your flights with it once and doesn't keep it (you can delete it on FsHub afterwards). |
@@ -36,7 +37,8 @@ one exception is the **Back catalogue** badge, for bringing them in.
    (your token shows the flights are yours), you add a screenshot of your profile on that platform showing your name and
    your flights or hours. Only the UniFly Team sees it.
 4. **The UniFly Team checks it.** Until then your imported flights are only visible to you. Once it's approved they
-   show in your logbook, and you get the **Back catalogue** badge. If it isn't approved, your account says why.
+   show in your logbook, and you get the **Back catalogue** badge. If it isn't approved, your account says why. Either
+way, the map tells you the next time you open it, and your account page shows it at the top until you press OK.
 
 ## What you'll see
 
@@ -65,7 +67,7 @@ From the Import flights card on your account:
 Your files aren't kept.
 
 - **FSAirlines and Fly UK:** read on the server straight away. Only the flights are kept, never the file.
-- **Volanta and Elevatex:** read in your browser. Only your flights (and, for Elevatex, a simplified path for each) are
+- **Volanta, Elevatex and SimToolKit Pro:** read in your browser. Only your flights (and, for Elevatex, a simplified path for each) are
   sent. Everything else in the export, like your email, friends and screenshots, stays on your computer.
 - **VATSIM and FsHub:** no file at all. Your FsHub token is only used to fetch your flights, then thrown away.
 

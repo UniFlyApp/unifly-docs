@@ -38,3 +38,9 @@ when) to copy. Whoever runs the party can change the plan. Parties are private: 
 
 The map spots group flights for you. Three or more pilots taking off from the same airport for the same place within
 45 minutes of each other are a group flight, shown in purple with a chip listing who's flying.
+
+Group flights get results like an event's: 🏆 **Results** in the Events window lists the group flights of the last 30
+days under the events, each with who flew it, the smoothest landings of those who made it, first there and the
+quickest.
+
+A party's flights together are added up as it goes: see [Party recaps](logbook.md#-party-recaps).
