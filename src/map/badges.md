@@ -431,9 +431,9 @@ Jump to: [Flying](#flying) · [Places](#places) · [Destination of the week](#de
 
 ## Ocean tracks
 
-- 🛤️ **Track follower** *(1 pt)*: Fly a whole North Atlantic Track while it's active.
+- 🛤️ **Track follower** *(1 pt)*: Fly a whole North Atlantic Track, while it's active or up to a day after.
 
-  The day's North Atlantic Tracks are on the map's 🌊 layer. Fly the ocean part of one (every point on it, within 30 nm) while it's valid, in its direction. They change each day: westbound ones are lettered A, B, C… and eastbound ones Z, Y, X…
+  The day's North Atlantic Tracks are on the map's 🌊 layer. Fly the ocean part of one (every point on it, within 30 nm) in its direction, while it's valid or up to a day after it ends (so an overnight westbound crossing on the day's track counts). They change each day: westbound ones are lettered A, B, C… and eastbound ones Z, Y, X…
 - ↔️ **Both ways** *(bronze, 2 pts)*: Fly an eastbound and a westbound North Atlantic Track.
 - ⬅️ **Westbound set** *(silver, 4 pts)*: Fly 5 different westbound North Atlantic Track letters.
 
