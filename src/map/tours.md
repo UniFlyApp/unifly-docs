@@ -1,6 +1,6 @@
 # Tours
 
-There are over 70 ready-made tours, from 4 legs to the 144-leg A2B World Tour: the Alps, Norway's
+There are over 70 ready-made tours, from 4 legs to the 501-leg A2B World Tour (2027): the Alps, Norway's
 fjords, Route 66, the North Atlantic ferry route, Cape to Cairo, Round Australia, the Spine of the Andes, the Arctic
 Circle and many more. Find them with 🧭 Tours in the Events window, or *Browse the tours* on a pilot's Goals tab, and
 filter them by length (Short, Long, Epic), region, or kind: **🏞️ Sightseeing** (tours built round the views),
@@ -10,6 +10,12 @@ filter them by length (Short, Long, Epic), region, or kind: **🏞️ Sightseein
 the Nordics and Russia, through the Middle East and right round Africa to Doha, a country at a time (144 legs, about
 51,000 nm). Liechtenstein's only airfield is the heliport at Balzers, so bring a helicopter for that leg, or land on
 its pad if you dare.
+
+**🌍 A2B World Tour (2027)** is A2B FlightSim's 2027 World Tour, all of it: from Lisbon round Europe and the Nordics,
+through the Middle East and right round Africa, across Russia to the Far East, through China, Japan, Korea, India and
+Southeast Asia, round Australia and the Pacific islands, round South America, the Caribbean and Mexico, across the USA,
+over Canada and Alaska, and home to Lisbon by Greenland and Iceland (501 legs, about 183,000 nm). It can only be started
+during 2027, but once you've joined, your legs count for as long as it takes you.
 There are badges for finishing 1, 5 and 15 tours, a tour of 20 legs or more, and a tour with aircraft rules.
 
 **Aircraft tours** can only be flown in particular aircraft, and their legs only count in those types: Alaska Bush
