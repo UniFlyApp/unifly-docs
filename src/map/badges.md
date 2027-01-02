@@ -2,7 +2,7 @@
 
 # Badges
 
-There are 227 badges to earn on the live map, plus 14 mishaps just for fun and 6 hidden badges that stay a secret until someone earns them. Tap any badge on the map to see your progress, how rare it is and who earned it first, or open the badges window from the 👤 menu.
+There are 226 badges to earn on the live map, plus 14 mishaps just for fun and 6 hidden badges that stay a secret until someone earns them. Tap any badge on the map to see your progress, how rare it is and who earned it first, or open the badges window from the 👤 menu.
 
 Badges are worked out from your flights automatically. A few rules apply to all of them:
 
@@ -41,9 +41,6 @@ Jump to: [Flying](#flying) · [Places](#places) · [Destination of the week](#de
 - 🔥 **Unstoppable** *(gold, 8 pts)*: Fly on 100 days in a row.
 - 📆 **Every day for a year** *(gold, 8 pts)*: Fly on 365 days in a row.
 - 🏃 **Marathon day** *(1 pt)*: Fly 12 hours in one day (UTC).
-- 🕰️ **Founding pilot** *(gold, 8 pts)*: Flew on UniFly in its first summer, June 2023.
-
-  For the pilots who flew on UniFly's first version in June 2023. Their flights from then are in their logbooks and count like any other.
 
 ## Places
 
@@ -525,6 +522,14 @@ Just for fun, worth no points, and not counted in your badge total.
 - 🗺️ **Scenic route**: Fly more than twice the direct distance between two airports.
 - 🤡 **Muppet**: Land with the gear up, harder than -1,000 fpm, and the tanks empty: all three at once.
 - ⛽ **Running on fumes**: Land with less than 2% of your fuel left (newer UniFly clients send the fuel).
+
+## No longer available
+
+These can't be earned any more. Only the pilots who have them see them on the map, and they aren't in anyone else's badge total, so everyone else can still get 100%.
+
+- 🕰️ **Founding pilot** *(gold, 8 pts)*: Flew on UniFly in its first summer, June 2023.
+
+  For the pilots who flew on UniFly's first version in June 2023. Their flights from then are in their logbooks and count like any other.
 
 ## Hidden badges
 
